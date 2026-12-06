@@ -23,4 +23,7 @@ Intelligent crime analysis and complaint management system, built with Java Spri
 5. The server starts at http://localhost:8080
 
 ## Team
-Add your team members' names here.
+Chinmayi.P
+D M Hafsa
+Deepa
+K.Amrutha.
